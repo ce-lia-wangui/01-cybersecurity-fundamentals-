@@ -144,3 +144,192 @@ Technologies such as the World Wide Web, HTTP, HTTPS, TCP/IP, email, HTML and DN
 
 Although the Internet offers advantages such as global market reach, convenience and faster communication, electronic businesses must address challenges involving cybersecurity, privacy, online fraud, connectivity and technical costs.
 
+# TOPIC 3: E-BUSINESS INFRASTRUCTURE
+
+## 3.1 Introduction to E-Business Infrastructure
+
+E-business infrastructure refers to the combination of hardware, software, networks, databases and other technological resources required to support electronic business operations. It provides the foundation that enables organisations to conduct business activities electronically, communicate with customers, process transactions and manage information.
+
+An effective e-business infrastructure ensures that business systems operate reliably, securely and efficiently. Without the necessary infrastructure, organisations may experience difficulties when providing online services, processing customer orders, managing payments and storing business information.
+
+For example, an online shopping company requires computers, servers, Internet connectivity, databases, websites and security systems to allow customers to browse products, place orders and make payments.
+
+## 3.2 Components of E-Business Infrastructure
+
+E-business infrastructure consists of several interconnected components that work together to support electronic business activities.
+
+### 3.2.1 Hardware Infrastructure
+
+Hardware refers to the physical devices and equipment used to operate electronic business systems. These include computers, servers, storage devices, routers, switches and other networking equipment.
+
+Servers are particularly important because they store and process information and provide services to users over a network. For example, an e-commerce website uses servers to display products, manage customer accounts and process orders.
+
+### 3.2.2 Software Infrastructure
+
+Software refers to the programs and applications used to perform business operations and manage computer systems.
+
+Examples include operating systems, database management systems, web browsers, accounting applications, customer relationship management systems and e-commerce platforms.
+
+Software enables organisations to automate business processes, manage information, communicate with customers and process transactions.
+
+### 3.2.3 Network Infrastructure
+
+Network infrastructure refers to the communication technologies and equipment that connect computers and other devices, allowing them to exchange information.
+
+It includes routers, switches, network cables, wireless access points, Internet connections and communication protocols.
+
+Network infrastructure is essential because electronic business depends on reliable communication between customers, employees, suppliers and business systems.
+
+For example, customers require Internet connectivity to access an online shopping platform, while the business requires network connectivity to process their orders.
+
+### 3.2.4 Database Infrastructure
+
+A database is an organised collection of related information that can be stored, accessed, managed and updated electronically.
+
+Businesses use databases to store customer details, product information, transaction records, employee information and inventory data.
+
+Database management systems help organisations retrieve, update and manage information efficiently.
+
+For example, an online shopping platform uses a database to store product prices, customer accounts, orders and payment records.
+
+### 3.2.5 Web Infrastructure
+
+Web infrastructure consists of the technologies and services required to create, host and operate websites and web-based applications.
+
+It includes web servers, domain names, web hosting services, web browsers, HTML, CSS, JavaScript and communication protocols such as HTTP and HTTPS.
+
+Web infrastructure allows customers and employees to access business services through websites and online applications.
+
+For example, an online banking platform depends on web infrastructure to allow customers to access their accounts and perform transactions.
+
+### 3.2.6 Security Infrastructure
+
+Security infrastructure consists of the technologies, policies and procedures used to protect electronic business systems and information from unauthorised access, damage, theft and cyberattacks.
+
+It includes firewalls, antivirus software, encryption, access controls, authentication systems, intrusion detection systems and security monitoring tools.
+
+Security infrastructure is important because electronic businesses process sensitive information such as customer details, passwords and financial transactions.
+
+For example, an online payment platform uses encryption and authentication mechanisms to protect customers' financial information.
+
+## 3.3 Models of E-Business Infrastructure
+
+E-business infrastructure can be understood through a layered approach. Each layer performs a specific function while supporting the operation of the overall business system.
+
+The main layers can be described as follows:
+
+1. **Business application layer:** This includes applications used to perform business activities, such as online shopping, banking, inventory management and customer relationship management.
+2. **Data layer:** This contains databases and information storage systems used to manage business records and transactions.
+3. **Middleware layer:** Middleware connects different applications and systems, allowing them to exchange information and work together.
+4. **Network layer:** This provides communication services that connect devices, servers and business systems.
+5. **Hardware layer:** This consists of physical devices such as computers, servers, storage equipment and networking hardware.
+
+These layers work together to ensure that electronic business services function effectively. For example, when a customer places an online order, the business application receives the request, the data layer stores the order, middleware may connect the application to payment services, and the network and hardware layers support the communication and processing involved.
+
+## 3.4 Cloud Computing in E-Business
+
+Cloud computing refers to the delivery of computing services such as servers, storage, databases, networking and software over the Internet.
+
+Instead of purchasing and maintaining all computing resources locally, organisations can obtain services from cloud service providers and access them when needed.
+
+Cloud computing is useful in electronic business because it allows organisations to reduce some infrastructure costs, increase flexibility and expand their services as demand grows.
+
+For example, an online retailer can host its website and database using cloud services rather than purchasing and maintaining its own physical servers.
+
+## 3.5 Types of Cloud Computing Services
+
+Cloud computing services are commonly classified into three main models.
+
+### 3.5.1 Infrastructure as a Service (IaaS)
+
+Infrastructure as a Service provides virtualised computing resources such as servers, storage and networking through the Internet.
+
+The customer manages the operating system, applications and data, while the cloud provider manages the underlying physical infrastructure.
+
+For example, a business can rent virtual servers to host its online shopping platform.
+
+### 3.5.2 Platform as a Service (PaaS)
+
+Platform as a Service provides an environment that allows developers to build, test, deploy and manage applications without managing the underlying infrastructure.
+
+The cloud provider manages the infrastructure and platform, allowing developers to concentrate on application development.
+
+For example, a software development team can use a cloud application platform to develop and deploy an online business application.
+
+### 3.5.3 Software as a Service (SaaS)
+
+Software as a Service provides ready-to-use software applications over the Internet, usually through a web browser or mobile application.
+
+The service provider manages the software, infrastructure, maintenance and updates.
+
+Examples include cloud-based email services, online accounting systems and customer relationship management applications.
+
+## 3.6 Importance of E-Business Infrastructure
+
+E-business infrastructure is important because it supports the effective operation of electronic business activities.
+
+**Efficient business operations:** Infrastructure allows organisations to automate processes such as order processing, inventory management and customer communication.
+
+**Improved communication:** Network and Internet technologies enable businesses to communicate with customers, suppliers and employees quickly.
+
+**Information management:** Databases allow organisations to store, retrieve, update and manage business information.
+
+**Customer service:** Websites and online applications allow customers to access products, services and support conveniently.
+
+**Business expansion:** Scalable infrastructure allows organisations to increase their online services as the number of customers and transactions grows.
+
+**Security:** Security systems help protect business information, customer data and electronic transactions from cyber threats.
+
+**Cost management:** Cloud computing and digital systems can reduce the need for some physical infrastructure and manual processes.
+
+## 3.7 Challenges of E-Business Infrastructure
+
+Although e-business infrastructure provides many benefits, organisations may experience several challenges when implementing and maintaining it.
+
+1. **High initial costs:** Purchasing hardware, software, networking equipment and security systems may require significant financial investment.
+2. **Maintenance requirements:** Infrastructure requires regular maintenance, updates, monitoring and technical support to ensure reliable operation.
+3. **Cybersecurity risks:** Business systems may be targeted by malware, phishing, ransomware and unauthorised access.
+4. **System failures:** Hardware breakdowns, software errors and network interruptions can affect business operations.
+5. **Data loss:** Organisations may lose important information because of system failures, human errors or cyberattacks if proper backup procedures are not implemented.
+6. **Technical skills:** Businesses require qualified personnel to install, manage, secure and maintain their infrastructure.
+7. **Scalability issues:** Infrastructure that is not properly designed may struggle to support increasing numbers of customers and transactions.
+8. **Dependence on Internet connectivity:** Businesses that rely on online systems may experience service interruptions when Internet connections become unavailable.
+
+## 3.8 Security Considerations in E-Business Infrastructure
+
+Security is an important part of e-business infrastructure because electronic business systems process information that may be sensitive or valuable.
+
+Organisations should implement authentication mechanisms to verify the identities of users before allowing access to business systems.
+
+Encryption should be used to protect information during transmission and storage. This helps prevent unauthorised individuals from reading sensitive information.
+
+Firewalls can be used to monitor and control network traffic, while intrusion detection systems help identify suspicious activities.
+
+Regular software updates are also necessary because they address security weaknesses that attackers may exploit.
+
+In addition, organisations should implement regular data backups, access control policies, employee security awareness training and incident response procedures.
+
+These measures help protect the confidentiality, integrity and availability of business information.
+
+## 3.9 Practical Example of E-Business Infrastructure
+
+Consider an online shopping business operating in Kenya.
+
+A customer visits the company's website using a smartphone or computer. The website is hosted on a web server that receives the customer's request and displays available products.
+
+The customer selects a product and places an order. The application communicates with a database to retrieve product information and store the order details.
+
+When the customer proceeds to payment, the system connects to a payment service that processes the transaction. Security mechanisms such as HTTPS and authentication help protect information exchanged during the process.
+
+After successful payment, the business system updates the order status and sends a confirmation message to the customer.
+
+This example demonstrates how hardware, software, network infrastructure, databases, web technologies and security systems work together to support electronic business.
+
+## 3.10 Summary
+
+E-business infrastructure refers to the technological resources required to support electronic business operations. Its major components include hardware, software, network infrastructure, databases, web infrastructure and security infrastructure.
+
+Cloud computing provides organisations with access to computing resources through the Internet. Its main service models are Infrastructure as a Service (IaaS), Platform as a Service (PaaS) and Software as a Service (SaaS).
+
+An effective e-business infrastructure improves communication, information management, customer service, operational efficiency and business expansion. However, organisations must address challenges such as high costs, maintenance, cybersecurity threats, system failures and Internet connectivity problems.
+
