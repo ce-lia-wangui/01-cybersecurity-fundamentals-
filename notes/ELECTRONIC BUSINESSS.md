@@ -12,12 +12,9 @@ It is important to understand that E-Commerce is part of E-Business. While E-Com
 # 1.3 Types of Electronic Commerce
 
 Electronic Commerce is classified according to the parties involved in a transaction. The main types include Business-to-Business, Business-to-Consumer, Consumer-to-Consumer, Consumer-to-Business and Business-to-Government.
-##Business-to-Business (B2B)
-Refers to transactions conducted between two businesses. For example, a manufacturer may sell products in bulk to a wholesaler through an online platform.
-## Business-to-Consumer (B2C) 
+**Business-to-Business (B2B)** Refers to transactions conducted between two businesses. For example, a manufacturer may sell products in bulk to a wholesaler through an online platform.
+Business-to-Consumer (B2C) 
 Involves transactions between a business and individual customers. An example is a customer purchasing a smartphone from Jumia.
-## Consumer-to-Consumer (C2C)
-Involves transactions between individual consumers through online marketplaces. For example, one person selling a second-hand phone to another person through an online platform.
-## Consumer-to-Business (C2B) 
-Occurs when individuals offer products or services to businesses. For example, a freelance software developer providing programming services to a company.
+**Consumer-to-Consumer (C2C)** Involves transactions between individual consumers through online marketplaces. For example, one person selling a second-hand phone to another person through an online platform.
+**Consumer-to-Business (C2B)** Occurs when individuals offer products or services to businesses. For example, a freelance software developer providing programming services to a company.
 Business-to-Government (B2G) involves electronic transactions between businesses and government institutions, such as companies submitting tenders through government procurement portals.
